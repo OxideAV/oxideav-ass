@@ -455,7 +455,7 @@ impl StyleDef {
     }
 
     /// Typed per-style margins `(MarginL, MarginR, MarginV)`, each a
-    /// [`MarginOverride`](crate::dialogue_margin::MarginOverride). A
+    /// [`MarginOverride`]. A
     /// per-event margin column supersedes the matching style margin when
     /// present; this accessor surfaces the style-level baseline.
     pub fn margins_typed(
@@ -742,7 +742,7 @@ impl Event {
     }
 
     /// Extract every override tag from the event's `Text` column as a
-    /// typed [`AnimatedTag`] stream, in document order.
+    /// typed [`AnimatedTag`](crate::animate::AnimatedTag) stream, in document order.
     ///
     /// The `Text` field is scanned for `{...}` override blocks; the
     /// contents of each block run through the same override-tag reader
@@ -1023,7 +1023,7 @@ impl StyleDef {
 }
 
 impl Event {
-    /// Project a `Dialogue:` event onto a shared [`SubtitleCue`].
+    /// Project a `Dialogue:` event onto a shared [`SubtitleCue`](oxideav_core::SubtitleCue).
     ///
     /// Returns `None` for non-`Dialogue` event kinds (Comment events,
     /// Picture / Sound / Movie / Command lines) which the IR cue path
@@ -1060,7 +1060,7 @@ impl AssScript {
     /// lower-cased with spaces folded to `_`, matching the base
     /// [`parse`](crate::parse) convention), every style row becomes a
     /// [`SubtitleStyle`], and every `Dialogue:` event becomes a
-    /// [`SubtitleCue`]. Comment / Picture / Sound / Movie / Command
+    /// [`SubtitleCue`](oxideav_core::SubtitleCue). Comment / Picture / Sound / Movie / Command
     /// events are skipped (the IR cue stream is dialogue-only), matching
     /// the base parser's behaviour.
     ///

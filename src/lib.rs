@@ -1009,7 +1009,7 @@ pub fn register_containers(reg: &mut ContainerRegistry) {
 /// codec sub-registry and the ASS container into the container
 /// sub-registry of the supplied [`RuntimeContext`].
 ///
-/// Also wired into [`oxideav_meta::register_all`] via the
+/// Also wired into `oxideav_meta::register_all` via the
 /// [`oxideav_core::register!`] macro below.
 pub fn register(ctx: &mut RuntimeContext) {
     register_codecs(&mut ctx.codecs);

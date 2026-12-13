@@ -33,7 +33,7 @@
 //! * [`NameOverride::Unset`] — column was empty or whitespace-only.
 //!   The dominant case in real scripts; equivalent to "no per-event
 //!   speaker label".
-//! * [`NameOverride::Name(s)`] — column carried a non-empty, trimmed
+//! * [`NameOverride::Name(s)`](crate::dialogue_name::NameOverride::Name) — column carried a non-empty, trimmed
 //!   string. The value is exposed as an owned `String`.
 //!
 //! The parser is total — it never panics and never returns an error.

@@ -436,7 +436,7 @@ pub enum AnimatedTag {
     /// resolves them into cumulative millisecond [`KaraokeSpan`]s.
     ///
     /// Unlike the transform / colour tags this is a timeline-level
-    /// concept rather than a per-frame state, so [`apply_tag`] treats it
+    /// concept rather than a per-frame state, so `apply_tag` treats it
     /// as a no-op on [`RenderState`]; renderers walk the spans instead.
     Karaoke { kind: KaraokeKind, cs: u32 },
     /// `\pbo<y>` — drawing baseline offset on the Y axis, in script-

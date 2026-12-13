@@ -36,7 +36,7 @@
 //! * [`LayerOverride::Default`] — column was empty, whitespace-only,
 //!   or the literal `0` (any sign / padding form). Equivalent to "no
 //!   per-event override; use the base layer 0".
-//! * [`LayerOverride::Layer(n)`] — column carried a non-zero signed
+//! * [`LayerOverride::Layer(n)`](crate::dialogue_layer::LayerOverride::Layer) — column carried a non-zero signed
 //!   integer. The value is exposed as `i32`.
 //!
 //! Malformed columns (non-numeric content, `i32` overflow) collapse to

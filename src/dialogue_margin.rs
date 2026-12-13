@@ -29,7 +29,7 @@
 //! * [`MarginOverride::Default`] — column was empty, whitespace-only,
 //!   or the `0` shorthand. The renderer reuses the named style's
 //!   matching margin.
-//! * [`MarginOverride::Pixels(n)`] — column carried a non-zero,
+//! * [`MarginOverride::Pixels(n)`](crate::dialogue_margin::MarginOverride::Pixels) — column carried a non-zero,
 //!   non-negative pixel count. `n` is exposed as `u32`.
 //!
 //! Malformed columns (negative integers, non-numeric content) collapse
